@@ -17,3 +17,14 @@ Salida: Resumen del pedido con los montos correspondientes en pesos dominicanos.
 
 Capturas del programa:
 
+1. Inicio del programa:
+![Inicio del programa](capturas/estado-inicial.jpeg)
+
+2. calculo de un pedido:
+![Pedido calculado](capturas/pedido-calculado.jpeg)
+
+3.Mensaje de validacion:
+![Mensaje de validación](capturas/validacion.jpeg)
+
+
+
